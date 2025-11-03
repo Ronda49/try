@@ -1,0 +1,5 @@
+print("This is Sudharshna")
+print("Testing the CI/CD pipeline")
+print("Deploying the application")
+print("Everything is working fine")
+print("CI/CD test completed successfully!")

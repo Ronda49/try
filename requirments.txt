@@ -1,0 +1,18 @@
+# requirements.txt
+
+# Core Python dependencies
+Flask==3.0.2              # for creating a simple web app or API
+gunicorn==21.2.0          # production WSGI server for deployment
+
+# DevOps & CI/CD utilities
+pytest==8.2.0             # for testing automation
+flake8==7.1.0             # for linting and code quality checks
+
+# Google Cloud SDK & APIs
+google-cloud-storage==2.18.0    # for interacting with GCP Storage Buckets
+google-cloud-logging==3.10.0    # for pushing logs to GCP Logging
+google-cloud-secret-manager==2.20.0  # for managing secrets securely
+google-cloud-core==2.4.1
+
+# Deployment helpers
+requests==2.32.3           # for HTTP requests (often used in automation)
